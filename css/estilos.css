@@ -1,0 +1,108 @@
+/* Estilo general */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+header {
+    background: #009688;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Bienvenida */
+.bienvenida {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Servicios */
+.servicios {
+    padding: 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Para que sea responsive */
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Blog */
+.blog {
+    padding: 20px;
+}
+
+.posts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.blog article {
+    width: 300px;
+    text-align: center;
+}
+
+.blog img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Galería */
+.galeria {
+    padding: 20px;
+    text-align: center;
+}
+
+.imagenes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 10px;
+}
+
+.imagenes img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Contacto */
+footer {
+    background: #009688;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
